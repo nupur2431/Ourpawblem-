@@ -1,0 +1,106 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Important Questions For You 👀</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: 'Arial', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #fff0f5, #fef6e4);
+    }
+
+    .card {
+      background: white;
+      width: 600px;
+      max-width: 90%;
+      padding: 40px;
+      border-radius: 25px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h1 {
+      color: #ff5c8a;
+      margin-bottom: 20px;
+      font-size: 28px;
+    }
+
+    #question {
+      font-size: 24px;
+      color: #333;
+      min-height: 120px;
+      line-height: 1.5;
+      margin: 30px 0;
+      transition: 0.3s;
+    }
+
+    button {
+      background: #ff5c8a;
+      color: white;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    .small {
+      margin-top: 20px;
+      color: #999;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Landlord’s Son Questionnaire 🏠💌</h1>
+    <div id="question"></div>
+    <button onclick="nextQuestion()">Answer Carefully</button>
+    <div class="small">No skipping. No lying. Slight judgment included.</div>
+  </div>
+
+  <script>
+    const questions = [
+      "Quick question: am I talking to you, or are you still emotionally subscribed to your ex?",
+      "How many tabs are open in your heart right now?",
+      "Be honest: do you text me because you like me or because your ex left you on read?",
+      "As my landlord’s son, are mixed signals included in the rent or extra charge?",
+      "Should I complain to your parents about emotional confusion?",
+      "Do I need tenant rights to ask where I stand?",
+      "Would your ex be surprised by how much you talk to me?",
+      "If your ex came back today, would my messages suddenly become 'seen'?",
+      "Why am I getting premium attention on a trial version of your feelings?",
+      "Am I your favorite distraction or your accidental attachment?",
+      "Would you be jealous if I started talking to someone less complicated?",
+      "Can I get an estimated delivery date for your intentions?",
+      "If I stop texting first, are you chasing me or accepting defeat?",
+      "Final question: should I keep entertaining this or invoice you for emotional confusion?"
+    ];
+
+    let current = 0;
+
+    function nextQuestion() {
+      document.getElementById("question").innerText = questions[current];
+      current++;
+      if (current >= questions.length) {
+        current = 0;
+      }
+    }
+
+    nextQuestion();
+  </script>
+
+</body>
+</html>
